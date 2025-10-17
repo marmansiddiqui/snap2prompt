@@ -1,0 +1,5 @@
+{
+  "name": "Snap2Prompt",
+  "description": "Upload an image to generate a rich, detailed, and creative prompt for AI art generation, content ideation, or creative writing. Customize the prompt style and download your result with a single click.",
+  "requestFramePermissions": []
+}

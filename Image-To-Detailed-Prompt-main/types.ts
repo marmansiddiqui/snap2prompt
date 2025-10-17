@@ -1,0 +1,7 @@
+
+export enum PromptStyle {
+  ARTISTIC = 'ARTISTIC',
+  CINEMATIC = 'CINEMATIC',
+  NARRATIVE = 'NARRATIVE',
+  TECHNICAL = 'TECHNICAL',
+}
